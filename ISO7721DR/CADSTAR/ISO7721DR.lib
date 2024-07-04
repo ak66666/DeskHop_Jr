@@ -1,0 +1,18 @@
+.ISO7721DR :1 ;High Speed, Robust EMC Reinforced Dual-Channel Digital Isolator
+SOIC127P600X175-8N
+*STM IC
+*NGS
+*PLB 1="VCC1" 2="OUTA" 3="INB" 4="GND1" 5="GND2" 6="OUTB" 7="INA" 8="VCC2"
+*MXP 8
+*DFN ISO7721DR
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (ISO7721DR)
+~!Mouser Part Number (595-ISO7721DR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO7721DR?qs=0C8XhJW8e4pvzxoLtrI8OQ%3D%3D)
+~!Arrow Part Number (ISO7721DR)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/iso7721dr/texas-instruments?region=nac)
+~!Link Datasheet (http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fiso7720)
+~!Height (1.75mm)
+~!3D_Model (ISO7721DR)
+ISO7721DR
+1.1!U 2.1!U 3.1!U 4.1!U 8.1!U 7.1!U 6.1!U 5.1!U 

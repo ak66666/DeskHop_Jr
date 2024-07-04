@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=ISO7721DR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=8
+Version=2.1
+Released=2019-05-09 09:21:30
+Downloaded=2024-07-01 00:58:29
+3D=Y

@@ -1,0 +1,18 @@
+.629104190121 :1 ;WURTH ELEKTRONIK - 629104190121 - CONN, USB 2 TYPE A, RCPT, 4POS, SMT
+"629104190121"
+*STM J
+*NGS
+*PLB 1="VBUS" 2="D-" 3="D+" 4="GND"
+*MXP 10
+*DFN 629104190121
+~!Manufacturer_Name (Wurth Elektronik)
+~!Manufacturer_Part_Number (629104190121)
+~!Mouser Part Number (710-629104190121)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/629104190121?qs=lBTPRtX1sU8FkkdswgHZbg%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (http://katalog.we-online.de/em/datasheet/629104190121.pdf)
+~!Height (-)
+~!3D_Model (629104190121)
+"629104190121"
+1.1!U 2.1!U 3.1!U 4.1!U 

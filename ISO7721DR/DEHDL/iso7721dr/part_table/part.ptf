@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'ISO7721DR'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "ISO7721DR" (!) = "", "SOIC127P600X175-8N", "Small Outline Packages", "595-ISO7721DR", "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO7721DR?qs=0C8XhJW8e4pvzxoLtrI8OQ%3D%3D", "ISO7721DR", "https://www.arrow.com/en/products/iso7721dr/texas-instruments?region=nac", "High Speed, Robust EMC Reinforced Dual-Channel Digital Isolator", "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fiso7720", "1.75 mm"
+END_PART
+
+END.

@@ -1,0 +1,9 @@
+Manufacturer=Würth Elektronik
+PartNumber=629104190121
+PartCategory=Connector
+PackageCategory=Other
+PinCount=4
+Version=1.1
+Released=2017-11-16 09:37:47
+Downloaded=2024-07-01 02:20:29
+3D=Y
