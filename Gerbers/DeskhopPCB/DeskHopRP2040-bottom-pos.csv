@@ -1,4 +1,4 @@
-Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+Ref,Val,Package,PosX,PosY,Rot,Side
 "C1","0.1uF","C_0402_1005Metric",139.685000,-475.300000,0.000000,bottom
 "C2","0.1uF","C_0402_1005Metric",130.200000,-469.350000,180.000000,bottom
 "C3","1uF","C_0402_1005Metric",123.500000,-465.650000,180.000000,bottom
