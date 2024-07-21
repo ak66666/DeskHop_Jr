@@ -1529,9 +1529,9 @@ F 11 "https://www.arrow.com/en/products/iso7721dr/texas-instruments?region=nac" 
 	1    0    0    -1  
 $EndComp
 Text Notes 1300 12350 0    197  ~ 0
-SIDE A \nIt will be on the RIGHT SIDE of the unit\nas the components are placed \non the PCB's bottom.
+SIDE A \nIt will be on the RIGHT SIDE of the unit
 Text Notes 11050 12250 0    197  ~ 0
-SIDE B\nIt will be on the LEFT SIDE of the unit\nas the components are placed \non the PCB's bottom.
+SIDE B\nIt will be on the LEFT SIDE of the unit
 Text GLabel 2550 9200 3    50   Input ~ 0
 UART_A_TX
 Text GLabel 2650 9200 3    50   Input ~ 0

@@ -2090,14 +2090,62 @@ $EndComp
 Wire Wire Line
 	8850 7650 9600 7650
 $Comp
-L power:+1V2 #PWR?
+L power:+1V2 #PWR0117
 U 1 1 669DD1EC
 P 13650 9800
-F 0 "#PWR?" H 13650 9650 50  0001 C CNN
+F 0 "#PWR0117" H 13650 9650 50  0001 C CNN
 F 1 "+1V2" H 13665 9973 50  0000 C CNN
 F 2 "" H 13650 9800 50  0001 C CNN
 F 3 "" H 13650 9800 50  0001 C CNN
 	1    13650 9800
 	-1   0    0    1   
 $EndComp
+$Comp
+L Mechanical:MountingHole_Pad H5
+U 1 1 669EC354
+P 17150 8550
+F 0 "H5" H 17250 8599 50  0000 L CNN
+F 1 "MountingHole_Pad" H 17250 8508 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 17150 8550 50  0001 C CNN
+F 3 "~" H 17150 8550 50  0001 C CNN
+	1    17150 8550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole_Pad H6
+U 1 1 669EC35A
+P 17400 8550
+F 0 "H6" H 17500 8599 50  0000 L CNN
+F 1 "MountingHole_Pad" H 17500 8508 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 17400 8550 50  0001 C CNN
+F 3 "~" H 17400 8550 50  0001 C CNN
+	1    17400 8550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole_Pad H7
+U 1 1 669EC360
+P 17650 8550
+F 0 "H7" H 17750 8599 50  0000 L CNN
+F 1 "MountingHole_Pad" H 17750 8508 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 17650 8550 50  0001 C CNN
+F 3 "~" H 17650 8550 50  0001 C CNN
+	1    17650 8550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole_Pad H8
+U 1 1 669EC366
+P 17900 8550
+F 0 "H8" H 18000 8599 50  0000 L CNN
+F 1 "MountingHole_Pad" H 18000 8508 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 17900 8550 50  0001 C CNN
+F 3 "~" H 17900 8550 50  0001 C CNN
+	1    17900 8550
+	1    0    0    -1  
+$EndComp
+NoConn ~ 17150 8650
+NoConn ~ 17400 8650
+NoConn ~ 17650 8650
+NoConn ~ 17900 8650
 $EndSCHEMATC
