@@ -1,16 +1,18 @@
 # Deskhop Jr.
 A remix of Hrvoje Čavrak's original Deskhop (https://github.com/hrvach/deskhop).
 
-The idea was to have a have a device which could be ordered fully assembled (at least the PCB part) and not requiring a case.
-While it works just fine it is not good financially, the part installation fee makes it too expensive for small batches.
-
+The idea was to have a have a device which could be ordered fully assembled (at least the PCB part).
 Side LED use different colors - green for side A (right) and red for side B (left).
-I decided to create a spacer between the PCB, to protect the internal components, even though it blocks access to the reset buttons.
 
-For the firmware I use a fork of the dev branch in which I added rudimentary support of QMK mouse keys and touchpad (https://github.com/ak66666/deskhop/tree/rc_ak66666).
-The original firmware also works.
+The case originally was a PCB plate on stand-offs, just to protect the parts.
+A 3D-printable spacer was added to keep the dust out, the ventilation was effectively blocked, yet it did not increase the temperature much.
+Later a 3D-printable case was added to replace the PCB sandwich option.
 
-![Parts and fully assembled unit](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Parts%20and%20Assembled.jpg)
-![Assembled unit shown from a side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Assembled%20Side%20View.jpg)
-![Front (connector) side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Assembled%20Front%20End.jpg)
-![Back side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Assembled%20Back%20Side.jpg)
+
+The original DeskHop v1 firmware is used: https://github.com/hrvach/deskhop
+
+![Top View](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Top%20View.jpg)
+![Back side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Bottom%20View.jpg)
+![Front (connector) side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Connector%20Side%20View.jpg)
+
+I sell them here: https://www.etsy.com/ca/listing/1763041320
