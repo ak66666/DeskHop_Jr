@@ -10934,14 +10934,6 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 57.15 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "Microcontroller in QFN Package"
 			(at 104.14 167.64 0)
 			(effects
@@ -13267,7 +13259,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GNDA"
 			(at 318.897 161.8742 0)
 			(effects
 				(font
@@ -13356,14 +13348,6 @@
 				)
 				(justify left)
 				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 400.05 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Description" "128M-bit Serial Flash Memory with uniform 4KB sectors and Dual/Quad SPI"
@@ -13680,14 +13664,6 @@
 				)
 				(justify left)
 				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 318.77 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Description" "Microcontroller in QFN Package"
@@ -14629,14 +14605,6 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 46.99 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "128M-bit Serial Flash Memory with uniform 4KB sectors and Dual/Quad SPI"
 			(at 99.06 111.76 0)
 			(effects
@@ -15413,14 +15381,6 @@
 				)
 				(justify left)
 				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 196.85 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Description" "High Speed, Robust EMC Reinforced Dual-Channel Digital Isolator"
