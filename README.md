@@ -4,7 +4,7 @@ A compact, single-board hardware variant of the open-source [DeskHop](https://gi
 DeskHop Jr integrates the dual RP2040 microcontroller circuitry directly onto a single custom PCB alongside the digital isolator and USB connectors, eliminating the need for separate Raspberry Pi Pico daughterboards.
 
 ## Hardware Overview
-* **Base Design:** Derived from the official DeskHop v.1 schematics by Hrvoje ?avrak.
+* **Base Design:** Derived from the official DeskHop v.1 schematics by Hrvoje Cavrak.
 * **Key Modifications:** Replaced the two off-the-shelf Raspberry Pi Pico boards with integrated RP2040 circuitry on a single custom KiCad PCB while retaining galvanic isolation and core switching functionality. Used color-coded LEDs to indicate side. 
 * **Repository Contents:** Includes KiCad schematics (`.kicad_sch`), PCB layout (`.kicad_pcb`), project files (`.kicad_pro`), and Bill of Materials (BOM). *(Note: The custom 3D enclosure was designed independently from scratch, and is included in this repository "3D Printed Case").*
 
@@ -30,7 +30,7 @@ DeskHop Jr runs the official, **unmodified** DeskHop firmware.
 
 ## Notice of Modification & Copyright
 In accordance with Section 5(a) of the GNU General Public License v3.0, this project carries prominent notice of changes made to the original design:
-* **Original DeskHop Design:** Copyright (C) 2023–2026 Hrvoje ?avrak
+* **Original DeskHop Design:** Copyright (C) 2023–2026 Hrvoje Cavrak
 * **DeskHop Jr Hardware Modifications:** Copyright (C) 2024-2026 Alexander Karmanov — Modified on 2024-08-01 from DeskHop v.1 schematics to integrate RP2040 circuitry onto a single custom PCB.
 
 ## License
@@ -41,7 +41,7 @@ You are free to copy, distribute, and modify these hardware files under the term
 This hardware and software are distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of **MERCHANTABILITY** or **FITNESS FOR A PARTICULAR PURPOSE**. See the GNU General Public License for more details.
 
 ## Acknowledgments
-* Huge thanks to **Hrvoje ?avrak** for creating and open-sourcing the original [DeskHop](https://github.com/hrvach/deskhop) project.
+* Huge thanks to **Hrvoje Cavrak** for creating and open-sourcing the original [DeskHop](https://github.com/hrvach/deskhop) project.
 
 ## Availability
 DeskHop Jr is [sold on ETSY](https://www.etsy.com/ca/listing/1763041320)
