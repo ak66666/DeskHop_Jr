@@ -743,7 +743,7 @@
       "plot": "Gerbers/Rev 2, 20261118/",
       "pos_files": "Gerbers/Rev 2, 20261118/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "DeskHopRP2040.step",
       "svg": "",
       "vrml": ""
     },
