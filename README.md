@@ -15,12 +15,23 @@ Minimal power and signal tracks on the bottom side, with silkscreen covering the
 ## Firmware
 DeskHop Jr runs the official, **unmodified** DeskHop firmware.
 * **Official Firmware Repository:** https://github.com/hrvach/deskhop
-* **Pre-flashed Version:** `[e.g., v0.80]` — Download the exact corresponding source code and `.uf2` releases from the [DeskHop Releases page](https://github.com/hrvach/deskhop/releases).
+* **Pre-flashed Version:** `[e.g., v0.80]` â€” Download the exact corresponding source code and `.uf2` releases from the [DeskHop Releases page](https://github.com/hrvach/deskhop/releases).
+
+## Photos
+
+### Rev.1
+![Top View](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Rev.1/Top%20View.jpg)
+![Back side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Rev.1/Bottom%20View.jpg)
+![Front (connector) side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Rev.1/Connector%20Side%20View.jpg)
+
+### Rev.2
+
+//TODO
 
 ## Notice of Modification & Copyright
 In accordance with Section 5(a) of the GNU General Public License v3.0, this project carries prominent notice of changes made to the original design:
-* **Original DeskHop Design:** Copyright (C) 2023–2026 Hrvoje ?avrak
-* **DeskHop Jr Hardware Modifications:** Copyright (C) 2024-2026 Alexander Karmanov — Modified on 2024-08-01 from DeskHop v.1 schematics to integrate RP2040 circuitry onto a single custom PCB.
+* **Original DeskHop Design:** Copyright (C) 2023â€“2026 Hrvoje ?avrak
+* **DeskHop Jr Hardware Modifications:** Copyright (C) 2024-2026 Alexander Karmanov â€” Modified on 2024-08-01 from DeskHop v.1 schematics to integrate RP2040 circuitry onto a single custom PCB.
 
 ## License
 This hardware design and the accompanying pre-installed firmware are distributed under the **GNU General Public License v3.0 (GPL-3.0)**.
