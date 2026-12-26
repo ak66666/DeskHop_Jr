@@ -19,14 +19,16 @@ DeskHop Jr runs the official, **unmodified** DeskHop firmware.
 
 ## Photos
 
+### Rev.2
+![Rev.1 and Rev.2 side-by-side](https://github.com/ak66666/DeskHop_Jr/blob/main/Photos/Rev.2/DeskHop%20Jr.%20Rev.1%20and%202.jpg)
+![Rev.1 Black Case](https://github.com/ak66666/DeskHop_Jr/blob/main/Photos/Rev.2/DeskHop%20Jr.%20Rev.1%20Black%20Case.jpg)
+![Rev.1 White Case](https://github.com/ak66666/DeskHop_Jr/blob/main/Photos/Rev.2/DeskHop%20Jr.%20Rev.1%20White%20Case.jpg)
+
 ### Rev.1
 ![Top View](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Rev.1/Top%20View.jpg)
 ![Back side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Rev.1/Bottom%20View.jpg)
 ![Front (connector) side](https://github.com/ak66666/DeskHopRP2040/blob/main/Photos/Rev.1/Connector%20Side%20View.jpg)
 
-### Rev.2
-
-//TODO
 
 ## Notice of Modification & Copyright
 In accordance with Section 5(a) of the GNU General Public License v3.0, this project carries prominent notice of changes made to the original design:
